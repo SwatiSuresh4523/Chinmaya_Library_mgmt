@@ -1,0 +1,10 @@
+📚 Chinmaya Smart Library – Book Issue Receipt
+
+Book Title   : The hunt for the Secret  Papyrus
+Book ID      : 3415
+Issued To    : A Aashretha (S159)
+Issue Date   : 2025-08-29
+Due Date     : 2025-09-05
+Status       : ✅ Issued
+
+Thank you for using Chinmaya Library!
